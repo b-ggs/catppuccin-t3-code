@@ -23,7 +23,7 @@ All four flavors included, plus 🍹 **Pinkdrink**, a pink-tinted take on Mocha:
 
 These are the official [Catppuccin for VS Code](https://github.com/catppuccin/vscode) theme files (T3 Code imports VS Code themes directly). All colors and design by the [Catppuccin community](https://github.com/catppuccin) — this repo just packages them for easy T3 Code import.
 
-Pinkdrink is not an official flavor. It's Mocha with its accent colors kept and its neutrals (text through crust) swapped for a pink-tinted set, matching the Pinkdrink ports for kitty, Neovim, Obsidian, OpenCode and Chrome.
+Pinkdrink is not an official flavor. It's Mocha with its accent colors kept and its neutrals (text through crust) swapped for a pink-tinted set, matching the Pinkdrink ports for kitty, Neovim, Obsidian, OpenCode and Chrome. One difference: surface0 (inputs, selections, raised surfaces) is `#453748`, kitty's inactive border color blended into the base, instead of `#44313b`, which looks brown against the purple base in T3 Code.
 
 ## License
 
