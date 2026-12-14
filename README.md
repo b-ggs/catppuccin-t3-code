@@ -2,7 +2,7 @@
 
 The soothing pastel [Catppuccin](https://catppuccin.com/) themes, packaged for **T3 Code**.
 
-All four flavors included:
+All four flavors included, plus 🍹 **Pinkdrink**, a pink-tinted take on Mocha:
 
 | Flavor | Appearance | File |
 |---|---|---|
@@ -10,6 +10,7 @@ All four flavors included:
 | 🌺 Macchiato | Dark | [`catppuccin-macchiato.json`](catppuccin-macchiato.json) |
 | 🪴 Frappé | Dark | [`catppuccin-frappe.json`](catppuccin-frappe.json) |
 | 🌻 Latte | Light | [`catppuccin-latte.json`](catppuccin-latte.json) |
+| 🍹 Pinkdrink | Dark | [`catppuccin-pinkdrink.json`](catppuccin-pinkdrink.json) |
 
 ## Install
 
@@ -21,6 +22,8 @@ All four flavors included:
 ## Credits
 
 These are the official [Catppuccin for VS Code](https://github.com/catppuccin/vscode) theme files (T3 Code imports VS Code themes directly). All colors and design by the [Catppuccin community](https://github.com/catppuccin) — this repo just packages them for easy T3 Code import.
+
+Pinkdrink is not an official flavor. It's Mocha with its accent colors kept and its neutrals (text through crust) swapped for a pink-tinted set, matching the Pinkdrink ports for kitty, Neovim, Obsidian, OpenCode and Chrome.
 
 ## License
 
